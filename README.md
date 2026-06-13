@@ -40,6 +40,17 @@ npm start
 npm run build
 ```
 
+## Demo Configuration
+
+To configure the demo address, the development server host, and the port, edit `docusaurus.config.ts`.
+
+This project centralizes these runtime settings in that file, so you should update it there rather than in documentation pages or sample components.
+
+## Current Project Status
+
+- Some default Docusaurus pages are still present and have not all been removed yet.
+- At this stage, only the `background` sample is considered 100% functional.
+
 ## Project Structure
 
 ```

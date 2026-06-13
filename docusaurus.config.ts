@@ -1,15 +1,15 @@
-import { themes as prismThemes } from 'prism-react-renderer';
-import type { Config } from '@docusaurus/types';
-import type * as Preset from '@docusaurus/preset-classic';
+import { themes as prismThemes } from "prism-react-renderer";
+import type { Config } from "@docusaurus/types";
+import type * as Preset from "@docusaurus/preset-classic";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 console.log(__dirname);
 
 const config: Config = {
-  title: 'HOOPS Visualize Web',
-  tagline: 'The Leading Graphics SDK',
-  favicon: 'img/hcfavicon.svg',
+  title: "HOOPS Visualize Web",
+  tagline: "The Leading Graphics SDK",
+  favicon: "img/hcfavicon.svg",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -17,53 +17,53 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'http://localhost:11180',
+  url: "http://localhost:11180",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: "/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'techsoft3d', // Usually your GitHub org/user name.
-  projectName: 'hoops-visualize-web', // Usually your repo name.
+  organizationName: "techsoft3d", // Usually your GitHub org/user name.
+  projectName: "hoops-visualize-web", // Usually your repo name.
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: "throw",
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: "en",
+    locales: ["en"],
   },
 
   customFields: {
-    demoUrl: 'http://localhost:4200',
-    serverUrl: 'localhost',
-    serverPort: '11180',
+    demoUrl: "http://localhost:4200",
+    serverHost: "localhost",
+    serverPort: "11180",
   },
 
   presets: [
     [
-      'classic',
+      "classic",
       {
         docs: {
-          sidebarPath: './sidebars.ts',
+          sidebarPath: "./sidebars.ts",
         },
         blog: {
           showReadingTime: true,
           feedOptions: {
-            type: ['rss', 'atom'],
+            type: ["rss", "atom"],
             xslt: true,
           },
           // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
+          onInlineTags: "warn",
+          onInlineAuthors: "warn",
+          onUntruncatedBlogPosts: "warn",
         },
         theme: {
           customCss:
-            '/home/benjamin/Bureau/dev/hoops-visualize-web/applications/hoops/apps/visualize-web/src/css/custom.css',
+            "/home/benjamin/Bureau/dev/hoops-visualize-web/applications/hoops/apps/visualize-web/src/css/custom.css",
         },
       } satisfies Preset.Options,
     ],
@@ -71,103 +71,103 @@ const config: Config = {
 
   themeConfig: {
     // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: "img/docusaurus-social-card.jpg",
     colorMode: {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'HOOPS Visualize Web',
+      title: "HOOPS Visualize Web",
       logo: {
-        alt: 'HOOPS Visualize Web',
-        src: 'img/logo.png',
+        alt: "HOOPS Visualize Web",
+        src: "img/logo.png",
       },
       items: [
         {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Samples',
+          type: "docSidebar",
+          sidebarId: "tutorialSidebar",
+          position: "left",
+          label: "Samples",
         },
         {
-          to: '/demo',
-          label: 'Demo',
-          position: 'left',
+          to: "/demo",
+          label: "Demo",
+          position: "left",
         },
         {
-          href: 'https://www.techsoft3d.com/developers/products/hoops-visualize/',
-          label: 'Web site',
-          position: 'right',
+          href: "https://www.techsoft3d.com/developers/products/hoops-visualize/",
+          label: "Web site",
+          position: "right",
         },
         {
-          href: 'https://github.com/techsoft3d',
-          label: 'GitHub',
-          position: 'right',
+          href: "https://github.com/techsoft3d",
+          label: "GitHub",
+          position: "right",
         },
       ],
     },
     footer: {
-      style: 'dark',
+      style: "dark",
       links: [
         {
-          title: 'HOOPS Visualize Web',
+          title: "HOOPS Visualize Web",
           items: [
             {
-              label: 'Web site',
-              to: 'https://www.techsoft3d.com/developers/products/hoops-visualize/',
+              label: "Web site",
+              to: "https://www.techsoft3d.com/developers/products/hoops-visualize/",
             },
             {
-              label: 'Samples',
-              to: '/samples',
+              label: "Samples",
+              to: "/samples",
             },
             {
-              label: 'Documentation',
-              to: 'https://docs.techsoft3d.com/hoops/visualize-web/',
+              label: "Documentation",
+              to: "https://docs.techsoft3d.com/hoops/visualize-web/",
             },
             {
-              label: 'FAQ',
-              to: 'https://www.techsoft3d.com/developers/products/hoops-visualize/#faq',
+              label: "FAQ",
+              to: "https://www.techsoft3d.com/developers/products/hoops-visualize/#faq",
             },
             {
-              label: 'Blogs',
-              to: 'https://www.techsoft3d.com/developers/products/hoops-visualize/#blogs',
+              label: "Blogs",
+              to: "https://www.techsoft3d.com/developers/products/hoops-visualize/#blogs",
             },
           ],
         },
         {
-          title: 'Community',
+          title: "Community",
           items: [
             {
-              label: 'Forum',
-              href: 'https://forum.techsoft3d.com/',
+              label: "Forum",
+              href: "https://forum.techsoft3d.com/",
             },
             {
-              label: 'GitHub',
-              href: 'https://github.com/techsoft3d',
+              label: "GitHub",
+              href: "https://github.com/techsoft3d",
             },
             {
-              label: 'Youtube',
-              href: 'https://www.youtube.com/user/TechSoft3D',
+              label: "Youtube",
+              href: "https://www.youtube.com/user/TechSoft3D",
             },
             {
-              label: 'X',
-              href: 'https://x.com/TechSoft3D',
+              label: "X",
+              href: "https://x.com/TechSoft3D",
             },
           ],
         },
         {
-          title: 'More',
+          title: "More",
           items: [
             {
-              label: 'Terms and conditions',
-              to: 'https://www.techsoft3d.com/legal/tpa/',
+              label: "Terms and conditions",
+              to: "https://www.techsoft3d.com/legal/tpa/",
             },
             {
-              label: 'Privacy Policy',
-              href: 'https://www.techsoft3d.com/legal/privacy-policy/',
+              label: "Privacy Policy",
+              href: "https://www.techsoft3d.com/legal/privacy-policy/",
             },
             {
-              label: 'Security',
-              href: 'https://www.techsoft3d.com/legal/security/',
+              label: "Security",
+              href: "https://www.techsoft3d.com/legal/security/",
             },
           ],
         },
