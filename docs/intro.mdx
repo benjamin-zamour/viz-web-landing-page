@@ -1,0 +1,55 @@
+---
+sidebar_position: 1
+---
+
+# Introduction
+
+Let's discover some of the features of **HOOPS Visualize Web** — a powerful toolkit for rendering and interacting with 3D engineering models in the browser.
+
+## Getting Started
+
+HOOPS Visualize Web enables developers to build high-performance, web-based 3D visualization applications. Built on top of the HOOPS Communicator platform, it provides a rich set of APIs for loading, displaying, and interacting with CAD models directly in any modern browser — no plugins required.
+
+## Loading a Model
+
+The simplest way to get started is to create a viewer instance and point it at a model file:
+
+```ts
+import { WebViewer } from '@hoops/visualize-web';
+
+const viewer = new WebViewer({
+  containerId: 'viewer-container',
+  endpointUri: 'https://your-server/models/',
+});
+
+viewer.start();
+```
+
+## Interacting with the Scene
+
+Once a model is loaded, you can programmatically select, highlight, and isolate parts of the scene:
+
+```ts
+// Highlight a node by its ID
+viewer.model.setNodesFaceColor([nodeId], new Communicator.Color(255, 165, 0));
+
+// Isolate specific nodes
+viewer.view.isolateNodes([nodeId]);
+```
+
+## Camera Control
+
+HOOPS Visualize Web provides built-in camera controls, and also allows you to set the camera programmatically:
+
+```ts
+const camera = viewer.view.getCamera();
+camera.setPosition(new Communicator.Point3(0, 50, 100));
+camera.setTarget(new Communicator.Point3(0, 0, 0));
+viewer.view.setCamera(camera);
+```
+
+## Next Steps
+
+- Explore the [API reference](#) for the full list of available methods.
+- Check out the [samples](/samples) section for more advanced use cases.
+- Visit the [HOOPS Communicator documentation](https://docs.techsoft3d.com) for platform-level guides.

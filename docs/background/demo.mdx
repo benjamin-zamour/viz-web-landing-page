@@ -1,0 +1,108 @@
+---
+sidebar_position: 1
+---
+
+import { Demo } from './Demo';
+
+# Background
+
+## Introduction
+
+This page explains how to configure background colors and anti-aliasing directly with the viewer API from @ts3d-hoops/web-viewer.
+
+The UI in the live demo is only a trigger layer. The actual rendering behavior is controlled by the WebViewer instance and its view methods.
+## Demo
+
+
+The demo below demonstrates how to use these viewer features.
+
+<Demo />
+
+## Core API Objects
+
+For this feature set, the key types are:
+
+- WebViewer
+- Color
+- AntiAliasingMode
+
+Example imports:
+
+```ts
+import { WebViewer, Color, AntiAliasingMode } from '@ts3d-hoops/web-viewer';
+```
+
+## Anti-Aliasing
+
+Anti-aliasing is toggled on the view with setAntiAliasingMode.
+
+```ts
+function setAntiAliasingEnabled(hwv: WebViewer, enabled: boolean) {
+	hwv.view.setAntiAliasingMode(
+		enabled ? AntiAliasingMode.SMAA : AntiAliasingMode.None,
+	);
+}
+```
+
+What this does:
+
+- AntiAliasingMode.SMAA enables edge smoothing.
+- AntiAliasingMode.None disables anti-aliasing.
+
+## Background Colors
+
+The background is a vertical gradient with top and bottom entries.
+
+You can read the current colors first:
+
+```ts
+const background = hwv.view.getBackgroundColor();
+// background.top
+// background.bottom
+```
+
+Then update either side independently:
+
+```ts
+function setTopBackground(hwv: WebViewer, top: Color) {
+	const bg = hwv.view.getBackgroundColor();
+	hwv.view.setBackgroundColor(top, bg.bottom);
+}
+
+function setBottomBackground(hwv: WebViewer, bottom: Color) {
+	const bg = hwv.view.getBackgroundColor();
+	hwv.view.setBackgroundColor(bg.top, bottom);
+}
+```
+
+You can also unset one side by passing null:
+
+```ts
+function unsetTopBackground(hwv: WebViewer) {
+	const bg = hwv.view.getBackgroundColor();
+	hwv.view.setBackgroundColor(null, bg.bottom);
+}
+
+function unsetBottomBackground(hwv: WebViewer) {
+	const bg = hwv.view.getBackgroundColor();
+	hwv.view.setBackgroundColor(bg.top, null);
+}
+```
+
+## Converting Hex to Color
+
+If your input comes from a color picker, convert hex to Color before calling setBackgroundColor:
+
+```ts
+function hexToColor(hex: string): Color {
+	const result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+	if (!result) {
+		return Color.black();
+	}
+
+	const r = parseInt(result[1], 16);
+	const g = parseInt(result[2], 16);
+	const b = parseInt(result[3], 16);
+	return new Color(r, g, b);
+}
+```
