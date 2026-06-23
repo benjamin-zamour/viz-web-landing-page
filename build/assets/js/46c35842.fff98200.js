@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvisualize_web=self.webpackChunkvisualize_web||[]).push([["9067"],{8954(e){e.exports=JSON.parse('{"metadata":{"permalink":"/viz-web-landing-page/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);

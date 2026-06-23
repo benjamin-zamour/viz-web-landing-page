@@ -63,8 +63,7 @@ const config: Config = {
           onUntruncatedBlogPosts: "warn",
         },
         theme: {
-          customCss:
-            "/home/benjamin/Bureau/dev/hoops-visualize-web/applications/hoops/apps/visualize-web/src/css/custom.css",
+          customCss: "./src/css/custom.css",
         },
       } satisfies Preset.Options,
     ],

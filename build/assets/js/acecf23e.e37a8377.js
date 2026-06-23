@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkvisualize_web=self.webpackChunkvisualize_web||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/viz-web-landing-page/blog","blogTitle":"Blog","authorsListPath":"/viz-web-landing-page/blog/authors"}')}}]);
