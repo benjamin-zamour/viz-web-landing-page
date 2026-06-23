@@ -17,15 +17,16 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: "http://localhost:11180",
+  url: "https://benjamin-zamour.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "/",
+  baseUrl: "/viz-web-landing-page/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "techsoft3d", // Usually your GitHub org/user name.
-  projectName: "hoops-visualize-web", // Usually your repo name.
+  organizationName: "benjamin-zamour", // Usually your GitHub org/user name.
+  projectName: "viz-web-landing-page", // Usually your repo name.
+  trailingSlash: false, // GitHub pages does not like trailing slashes
 
   onBrokenLinks: "throw",
 
