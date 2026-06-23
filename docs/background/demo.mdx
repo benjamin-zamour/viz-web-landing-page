@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-import { Demo } from './Demo';
+import BrowserOnly from '@docusaurus/BrowserOnly';
 
 # Background
 
@@ -16,7 +16,12 @@ The UI in the live demo is only a trigger layer. The actual rendering behavior i
 
 The demo below demonstrates how to use these viewer features.
 
-<Demo />
+<BrowserOnly>
+  {() => {
+    const { Demo } = require('./Demo');
+    return <Demo />;
+  }}
+</BrowserOnly>
 
 ## Core API Objects
 

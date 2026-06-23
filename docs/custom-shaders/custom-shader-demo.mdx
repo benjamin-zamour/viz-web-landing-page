@@ -2,8 +2,13 @@
 sidebar_position: 1
 ---
 
-import CustomShaderDemo from './components/demo';
+import BrowserOnly from '@docusaurus/BrowserOnly';
 
 # Demo
 
-<CustomShaderDemo />
+<BrowserOnly>
+  {() => {
+    const CustomShaderDemo = require('./components/demo').default;
+    return <CustomShaderDemo />;
+  }}
+</BrowserOnly>

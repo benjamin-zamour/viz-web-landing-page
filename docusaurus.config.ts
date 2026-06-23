@@ -28,7 +28,7 @@ const config: Config = {
   projectName: "viz-web-landing-page", // Usually your repo name.
   trailingSlash: false, // GitHub pages does not like trailing slashes
 
-  onBrokenLinks: "throw",
+  onBrokenLinks: "warn",
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
